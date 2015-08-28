@@ -1,7 +1,7 @@
-## Howto fix situation when protection is not working?
+## Q1 Howto fix situation when protection is not working?
 
 
-**Howto fix situation when protection is not working?**
+**Q1 Howto fix situation when protection is not working?**
 
 - run useriface.exe & look on protected disk – is there a “progressbar”?
 (progressbar shows journal space used in %) – easy to see it
