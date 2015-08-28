@@ -12,6 +12,9 @@ How to fix:
 
 driver doesnt allow to delete so:
  
+- run GUI
+- remove protection (from windows system disk ; c:)
+- reboot
 - run regedit.exe
 - goto
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{71A27CDD-812A-11D0-BEC7-08002BE2092F}]
